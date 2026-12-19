@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AppVault Pro — Unlock Premium Apps & Exclusive Rewards</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <!-- Google Fonts: Plus Jakarta Sans -->
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Plus Jakarta Sans', 'sans-serif'],
+                    },
+                    animation: {
+                        'blob': 'blob 8s infinite',
+                        'pulse-slow': 'pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+                        'float': 'float 4s ease-in-out infinite',
+                    },
+                    keyframes: {
+                        blob: {
+                            '0%': { transform: 'translate(0px, 0px) scale(1)' },
+                            '33%': { transform: 'translate(35px, -45px) scale(1.12)' },
+                            '66%': { transform: 'translate(-25px, 25px) scale(0.92)' },
+                            '100%': { transform: 'translate(0px, 0px) scale(1)' },
+                        },
+                        float: {
+                            '0%, 100%': { transform: 'translateY(0)' },
+                            '50%': { transform: 'translateY(-10px)' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body {
+            background-color: #070913;
+            color: #ffffff;
+            overflow-x: hidden;
+        }
+
+        /* Ultra Glassmorphism Cards */
+        .glass-card {
+            background: rgba(255, 255, 255, 0.04);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.12);
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.45);
+        }
+
+        .glass-card-hover {
+            transition: all 0.35s cubic-bezier(0.25, 0.8, 0.25, 1);
+        }
+
+        .glass-card-hover:hover {
+            transform: translateY(-6px);
+            border-color: rgba(168, 85, 247, 0.5);
+            background: rgba(255, 255, 255, 0.07);
+            box-shadow: 0 25px 60px rgba(139, 92, 246, 0.25);
+        }
+
+        /* ==========================================
+           ALL BUTTONS: TRANSPARENT HOVER EFFECT
+           ========================================== */
+        .btn-ultra {
+            position: relative;
+            background: linear-gradient(135deg, #ec4899 0%, #8b5cf6 50%, #06b6d4 100%);
+            background-size: 200% auto;
+            color: #ffffff;
+            border: 2px solid transparent;
+            transition: all 0.35s ease;
+            overflow: hidden;
+            z-index: 1;
+            cursor: pointer;
+        }
+
+        .btn-ultra:hover {
+            background: transparent !important;
+            border-color: #38bdf8;
+            color: #38bdf8;
+            box-shadow: 0 0 25px rgba(56, 189, 248, 0.45), inset 0 0 15px rgba(56, 189, 248, 0.18);
+            transform: translateY(-2px);
+        }
+
+        .btn-ultra-secondary {
+            background: rgba(255, 255, 255, 0.1);
+            border: 2px solid rgba(255, 255, 255, 0.25);
+            color: #ffffff;
+            backdrop-filter: blur(10px);
+            transition: all 0.35s ease;
+            cursor: pointer;
+        }
+
+        .btn-ultra-secondary:hover {
+            background: transparent !important;
+            border-color: #ec4899;
+            color: #f472b6;
+            box-shadow: 0 0 22px rgba(236, 72, 153, 0.4), inset 0 0 12px rgba(236, 72, 153, 0.15);
+            transform: translateY(-2px);
+        }
+
+        .btn-app-install {
+            background: linear-gradient(90deg, #10b981, #06b6d4);
+            border: 2px solid transparent;
+            color: #ffffff;
+            transition: all 0.35s ease;
+            cursor: pointer;
+        }
+
+        .btn-app-install:hover {
+            background: transparent !important;
+            border-color: #10b981;
+            color: #34d399;
+            box-shadow: 0 0 20px rgba(16, 185, 129, 0.45), inset 0 0 12px rgba(16, 185, 129, 0.15);
+            transform: translateY(-2px);
+        }
+
+        /* Vibrant Gradient Text */
+        .gradient-text {
+            background: linear-gradient(135deg, #f472b6 0%, #c084fc 35%, #38bdf8 70%, #34d399 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: #070913; }
+        ::-webkit-scrollbar-thumb {
+            background: linear-gradient(180deg, #ec4899, #8b5cf6, #06b6d4);
+            border-radius: 10px;
+        }
+    </style>
+
+    <!-- CPA Content Locker Script (End of Head Tag) -->
+    <script type="text/javascript">
+        var kmufV_eFK_CmUJfc={"it":4646441,"key":"91e08"};
+    </script>
+    <script src="https://d18k3i06xdslhs.cloudfront.net/5aa7004.js"></script>
+</head>
+<body class="relative min-h-screen antialiased selection:bg-pink-500 selection:text-white">
+
+    <!-- Colorful Animated Background Orbs -->
+    <div class="fixed inset-0 overflow-hidden pointer-events-none -z-10">
+        <div class="absolute top-[-10%] left-[-10%] w-[480px] h-[480px] bg-purple-600/35 rounded-full mix-blend-screen filter blur-[120px] animate-blob"></div>
+        <div class="absolute top-[20%] right-[-10%] w-[450px] h-[450px] bg-pink-600/30 rounded-full mix-blend-screen filter blur-[120px] animate-blob animation-delay-2000"></div>
+        <div class="absolute bottom-[-15%] left-[25%] w-[520px] h-[520px] bg-cyan-500/30 rounded-full mix-blend-screen filter blur-[130px] animate-blob animation-delay-4000"></div>
+    </div>
+
+    <!-- Top Live Activity Ticker -->
+    <div class="w-full bg-white/5 border-b border-white/10 backdrop-blur-md py-2 px-4 sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2 text-xs sm:text-sm">
+            <div class="flex items-center gap-2">
+                <span class="relative flex h-2.5 w-2.5">
+                    <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
+                    <span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-emerald-500"></span>
+                </span>
+                <span id="live-ticker" class="text-slate-200 font-medium">Alex M. just installed <strong class="text-cyan-300">Nova VPN Pro</strong> & unlocked access!</span>
+            </div>
+            <div class="hidden sm:flex items-center gap-4 text-slate-300">
+                <span><i class="fa-solid fa-shield-halved text-emerald-400 mr-1"></i> 100% Verified Apps</span>
+                <span><i class="fa-solid fa-users text-pink-400 mr-1"></i> <span id="online-users">1,482</span> Online</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navbar -->
+    <header class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-6 pb-4">
+        <nav class="glass-card rounded-2xl px-5 py-3.5 flex items-center justify-between">
+            <a href="#" class="flex items-center gap-2.5">
+                <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-pink-500 via-purple-500 to-cyan-400 flex items-center justify-center shadow-lg shadow-purple-500/30">
+                    <i class="fa-solid fa-bolt text-white text-lg"></i>
+                </div>
+                <span class="font-extrabold text-xl tracking-tight">AppVault <span class="gradient-text">Pro</span></span>
+            </a>
+
+            <div class="hidden md:flex items-center gap-8 text-sm font-medium text-slate-300">
+                <a href="#apps" class="hover:text-cyan-300 transition">Featured Apps</a>
+                <a href="#steps" class="hover:text-pink-300 transition">How It Works</a>
+                <a href="#reviews" class="hover:text-purple-300 transition">Reviews</a>
+            </div>
+
+            <button onclick="_Vm()" class="btn-ultra px-5 py-2.5 rounded-xl font-bold text-sm flex items-center gap-2">
+                <i class="fa-solid fa-lock-open"></i> Unlock Now
+            </button>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-10 pb-16 lg:pt-16">
+        <div class="grid lg:grid-cols-12 gap-12 items-center">
+            <!-- Hero Left -->
+            <div class="lg:col-span-7 text-center lg:text-left">
+                <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full glass-card border-pink-500/30 text-xs sm:text-sm font-semibold text-pink-300 mb-6">
+                    <i class="fa-solid fa-fire text-amber-400"></i> Trending CPA App Install Portal 2026
+                </div>
+
+                <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold leading-tight tracking-tight mb-6">
+                    Install Premium Apps & <span class="gradient-text">Unlock Exclusive Rewards</span>
+                </h1>
+
+                <p class="text-slate-300 text-base sm:text-lg max-w-2xl mx-auto lg:mx-0 mb-8 leading-relaxed">
+                    Complete a quick human verification by installing one sponsored app from our curated vault. Safe, fast, and works seamlessly on Android, iOS, and Desktop.
+                </p>
+
+                <!-- Hero CTA Buttons -->
+                <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 mb-10">
+                    <button onclick="_Vm()" class="btn-ultra w-full sm:w-auto px-8 py-4 rounded-2xl font-extrabold text-base flex items-center justify-center gap-2.5 shadow-xl shadow-purple-500/25">
+                        <i class="fa-solid fa-cloud-arrow-down text-lg"></i> Start Free Install
+                    </button>
+                    <button onclick="_Vm()" class="btn-ultra-secondary w-full sm:w-auto px-8 py-4 rounded-2xl font-bold text-base flex items-center justify-center gap-2.5">
+                        <i class="fa-solid fa-layer-group"></i> Browse Offers
+                    </button>
+                </div>
+
+                <!-- Trust Badges -->
+                <div class="flex flex-wrap items-center justify-center lg:justify-start gap-6 text-xs sm:text-sm text-slate-400">
+                    <div class="flex items-center gap-2">
+                        <i class="fa-brands fa-android text-emerald-400 text-lg"></i> Android Ready
+                    </div>
+                    <div class="flex items-center gap-2">
+                        <i class="fa-brands fa-apple text-white text-lg"></i> iOS Ready
+                    </div>
+                    <div class="flex items-center gap-2">
+                        <i class="fa-solid fa-bolt-lightning text-amber-400 text-lg"></i> Instant Unlock
+                    </div>
+                </div>
+            </div>
+
+            <!-- Hero Right Visual Card -->
+            <div class="lg:col-span-5">
+                <div class="glass-card rounded-3xl p-6 sm:p-7 relative animate-float border-cyan-500/30">
+                    <div class="absolute -top-3 -right-3 bg-gradient-to-r from-pink-500 to-amber-500 text-white text-xs font-extrabold px-3.5 py-1 rounded-full shadow-lg">
+                        MOST POPULAR
+                    </div>
+
+                    <div class="flex items-center gap-4 mb-6">
+                        <div class="w-16 h-16 rounded-2xl bg-gradient-to-tr from-cyan-400 via-blue-500 to-purple-600 flex items-center justify-center shadow-lg shadow-cyan-500/30">
+                            <i class="fa-solid fa-gem text-white text-3xl"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-extrabold">Premium Unlock Pack</h3>
+                            <p class="text-xs text-cyan-300 font-semibold">Verified Content Locker Gateway</p>
+                        </div>
+                    </div>
+
+                    <!-- Progress Mockup -->
+                    <div class="bg-black/30 rounded-2xl p-4 border border-white/10 mb-5">
+                        <div class="flex justify-between text-xs font-semibold mb-2">
+                            <span class="text-slate-300">Unlock Progress</span>
+                            <span class="text-emerald-400">1 App Required</span>
+                        </div>
+                        <div class="w-full h-3 bg-white/10 rounded-full overflow-hidden">
+                            <div class="h-full w-2/3 bg-gradient-to-r from-pink-500 via-purple-500 to-cyan-400 rounded-full animate-pulse"></div>
+                        </div>
+                        <p class="text-[11px] text-slate-400 mt-2.5 flex items-center gap-1.5">
+                            <i class="fa-solid fa-circle-info text-cyan-400"></i> Install 1 app below & open for 30 seconds to auto-unlock.
+                        </p>
+                    </div>
+
+                    <button onclick="_Vm()" class="btn-ultra w-full py-3.5 rounded-xl font-bold text-sm flex items-center justify-center gap-2">
+                        <i class="fa-solid fa-unlock"></i> Continue to Offer Wall
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Apps Grid (Content Locker Offers) -->
+    <section id="apps" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
+        <div class="text-center max-w-2xl mx-auto mb-12">
+            <span class="text-cyan-400 font-bold text-xs uppercase tracking-widest">Sponsor Offers</span>
+            <h2 class="text-3xl sm:text-4xl font-extrabold mt-2 mb-4">Choose <span class="gradient-text">1 App to Install</span></h2>
+            <p class="text-slate-300 text-sm sm:text-base">Click any install button below to launch the official CPA content locker verification.</p>
+        </div>
+
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+            <!-- App Card 1 -->
+            <div class="glass-card glass-card-hover rounded-3xl p-6 flex flex-col justify-between">
+                <div>
+                    <div class="flex items-start justify-between mb-4">
+                        <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-emerald-400 to-cyan-600 flex items-center justify-center shadow-lg">
+                            <i class="fa-solid fa-shield-cat text-white text-2xl"></i>
+                        </div>
+                        <span class="px-3 py-1 rounded-full text-[11px] font-bold bg-emerald-500/20 text-emerald-300 border border-emerald-500/30">EASY • 30 SEC</span>
+                    </div>
+                    <h3 class="text-xl font-bold mb-1">Nova VPN Turbo</h3>
+                    <p class="text-xs text-amber-400 mb-3">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i>
+                        <span class="text-slate-400 ml-1">4.9 (84K+)</span>
+                    </p>
+                    <p class="text-sm text-slate-300 mb-6">Ultra-fast secure VPN utility. Install, open once, and keep running for 30 seconds to unlock.</p>
+                </div>
+                <button onclick="_Vm()" class="btn-app-install w-full py-3 rounded-xl font-bold text-sm flex items-center justify-center gap-2">
+                    <i class="fa-solid fa-download"></i> Install & Unlock
+                </button>
+            </div>
+
+            <!-- App Card 2 -->
+            <div class="glass-card glass-card-hover rounded-3xl p-6 flex flex-col justify-between">
+                <div>
+                    <div class="flex items-start justify-between mb-4">
+                        <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-pink-500 to-rose-600 flex items-center justify-center shadow-lg">
+                            <i class="fa-solid fa-gamepad text-white text-2xl"></i>
+                        </div>
+                        <span class="px-3 py-1 rounded-full text-[11px] font-bold bg-pink-500/20 text-pink-300 border border-pink-500/30">HOT OFFER</span>
+                    </div>
+                    <h3 class="text-xl font-bold mb-1">Cyber Rush Arena</h3>
+                    <p class="text-xs text-amber-400 mb-3">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                        <span class="text-slate-400 ml-1">4.8 (120K+)</span>
+                    </p>
+                    <p class="text-sm text-slate-300 mb-6">Free action arcade game. Download and complete the quick tutorial stage to verify your unlock.</p>
+                </div>
+                <button onclick="_Vm()" class="btn-ultra w-full py-3 rounded-xl font-bold text-sm flex items-center justify-center gap-2">
+                    <i class="fa-solid fa-download"></i> Install & Unlock
+                </button>
+            </div>
+
+            <!-- App Card 3 -->
+            <div class="glass-card glass-card-hover rounded-3xl p-6 flex flex-col justify-between">
+                <div>
+                    <div class="flex items-start justify-between mb-4">
+                        <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-purple-500 to-indigo-600 flex items-center justify-center shadow-lg">
+                            <i class="fa-solid fa-wand-magic-sparkles text-white text-2xl"></i>
+                        </div>
+                        <span class="px-3 py-1 rounded-full text-[11px] font-bold bg-cyan-500/20 text-cyan-300 border border-cyan-500/30">INSTANT</span>
+                    </div>
+                    <h3 class="text-xl font-bold mb-1">AI Photo Enhancer</h3>
+                    <p class="text-xs text-amber-400 mb-3">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i>
+                        <span class="text-slate-400 ml-1">4.7 (65K+)</span>
+                    </p>
+                    <p class="text-sm text-slate-300 mb-6">Upscale blurry photos with one tap. Install and launch the app to receive instant confirmation.</p>
+                </div>
+                <button onclick="_Vm()" class="btn-ultra-secondary w-full py-3 rounded-xl font-bold text-sm flex items-center justify-center gap-2">
+                    <i class="fa-solid fa-download"></i> Install & Unlock
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section id="steps" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
+        <div class="glass-card rounded-3xl p-8 sm:p-12">
+            <div class="text-center mb-10">
+                <h2 class="text-3xl font-extrabold mb-3">How It <span class="gradient-text">Works</span></h2>
+                <p class="text-slate-300 text-sm">Three simple steps to unlock your content automatically.</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="text-center">
+                    <div class="w-14 h-14 mx-auto rounded-2xl bg-gradient-to-br from-pink-500 to-purple-600 flex items-center justify-center text-xl font-extrabold mb-4 shadow-lg shadow-pink-500/25">1</div>
+                    <h3 class="font-bold text-lg mb-2">Pick an App</h3>
+                    <p class="text-sm text-slate-300">Select any free sponsor app from the featured offer cards above.</p>
+                </div>
+                <div class="text-center">
+                    <div class="w-14 h-14 mx-auto rounded-2xl bg-gradient-to-br from-purple-500 to-cyan-500 flex items-center justify-center text-xl font-extrabold mb-4 shadow-lg shadow-purple-500/25">2</div>
+                    <h3 class="font-bold text-lg mb-2">Install & Open</h3>
+                    <p class="text-sm text-slate-300">Download from the official store and keep the app open for 30 seconds.</p>
+                </div>
+                <div class="text-center">
+                    <div class="w-14 h-14 mx-auto rounded-2xl bg-gradient-to-br from-cyan-400 to-emerald-500 flex items-center justify-center text-xl font-extrabold mb-4 shadow-lg shadow-emerald-500/25">3</div>
+                    <h3 class="font-bold text-lg mb-2">Auto Unlock</h3>
+                    <p class="text-sm text-slate-300">Our system verifies completion instantly and unlocks your reward.</p>
+                </div>
+            </div>
+
+            <div class="mt-10 text-center">
+                <button onclick="_Vm()" class="btn-ultra px-8 py-3.5 rounded-xl font-bold text-sm inline-flex items-center gap-2">
+                    <i class="fa-solid fa-shield-check"></i> Verify & Unlock Locker
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section id="reviews" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-12">
+        <div class="grid md:grid-cols-3 gap-6">
+            <div class="glass-card rounded-2xl p-5">
+                <p class="text-xs text-amber-400 mb-2">★★★★★</p>
+                <p class="text-sm text-slate-200 mb-3">"Installed Nova VPN for 30 seconds and unlocked immediately."</p>
+                <p class="text-xs text-slate-400 font-semibold">— Tariq M., Android</p>
+            </div>
+            <div class="glass-card rounded-2xl p-5">
+                <p class="text-xs text-amber-400 mb-2">★★★★★</p>
+                <p class="text-sm text-slate-200 mb-3">"Super smooth locker popup on iPhone, no issues at all."</p>
+                <p class="text-xs text-slate-400 font-semibold">— Nadia R., iOS</p>
+            </div>
+            <div class="glass-card rounded-2xl p-5">
+                <p class="text-xs text-amber-400 mb-2">★★★★★</p>
+                <p class="text-sm text-slate-200 mb-3">"Fastest app verification flow I've used this week."</p>
+                <p class="text-xs text-slate-400 font-semibold">— Kevin L., Desktop</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-6 pb-12 text-center text-xs text-slate-400">
+        <div class="border-t border-white/10 pt-8">
+            <p class="mb-2">© 2026 AppVault Pro. All rights reserved.</p>
+            <p class="max-w-2xl mx-auto opacity-75">
+                Disclaimer: This page contains sponsored affiliate/CPA content locker offers. App availability may vary by country and device. Always download apps from official stores.
+            </p>
+        </div>
+    </footer>
+
+    <!-- JavaScript Logic & Live Ticker -->
+    <script>
+        // Safe wrapper for _Vm()
+        function launchLocker() {
+            if (typeof window._Vm === "function") {
+                window._Vm();
+            } else {
+                console.warn("Locker script (_Vm) is still loading or blocked.");
+            }
+        }
+
+        // Bind _Vm() to every button on the page automatically as well
+        document.addEventListener("DOMContentLoaded", function () {
+            document.querySelectorAll("button").forEach(function (btn) {
+                if (!btn.hasAttribute("onclick")) {
+                    btn.addEventListener("click", launchLocker);
+                }
+            });
+        });
+
+        // Live Ticker Messages
+        const tickerMessages = [
+            'Alex M. just installed <strong class="text-cyan-300">Nova VPN Turbo</strong> & unlocked access!',
+            'Sarah K. just completed <strong class="text-pink-300">Cyber Rush Arena</strong> (2m ago)',
+            'Rahim H. just installed <strong class="text-emerald-300">AI Photo Enhancer</strong> & verified!',
+            'Daniel T. unlocked <strong class="text-purple-300">Premium Vault Pack</strong> (Just now)'
+        ];
+        let tickerIndex = 0;
+        setInterval(() => {
+            tickerIndex = (tickerIndex + 1) % tickerMessages.length;
+            document.getElementById("live-ticker").innerHTML = tickerMessages[tickerIndex];
+        }, 4000);
+
+        // Random Online Users Count
+        setInterval(() => {
+            const base = 1450;
+            const rand = Math.floor(Math.random() * 80);
+            document.getElementById("online-users").textContent = (base + rand).toLocaleString();
+        }, 5000);
+    </script>
+</body>
+</html>
